@@ -29,7 +29,7 @@
     "moment-timezone": "0.6.6",
     "node-telegram-bot-api": "0.67.0",
     "pino": "8.21.0",
-    "pino-elasticsearch": "6.7.0",
+    "pino-elasticsearch": "9.0.0",
     "pino-pretty": "9.4.1",
     "rss-parser": "3.13.0"
   },
