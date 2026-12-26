@@ -1,4 +1,4 @@
-import { Subscribe } from 'src/entities/Subscribe';
+import { Subscribe } from '#src/entities/Subscribe.js';
 
 export class User {
     public chatId: number;

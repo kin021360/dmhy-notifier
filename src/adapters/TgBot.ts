@@ -1,8 +1,8 @@
 import TelegramBot from 'node-telegram-bot-api';
 
-import TgError from 'src/entities/TgError';
-import { TgMessage } from 'src/entities/TgMessage';
-import { logger as baseLogger } from 'src/logger';
+import TgError from '#src/entities/TgError.js';
+import { TgMessage } from '#src/entities/TgMessage.js';
+import { logger as baseLogger } from '#src/logger.js';
 
 const logger = baseLogger.child({ source: 'TgBot' });
 

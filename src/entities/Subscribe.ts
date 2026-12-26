@@ -1,7 +1,7 @@
 import crypto from 'crypto';
 
-import { RssResultItem } from 'src/entities/RssResultItem';
-import { isBig5, isMatch } from 'src/utils';
+import { RssResultItem } from '#src/entities/RssResultItem.js';
+import { isBig5, isMatch } from '#src/utils/index.js';
 
 export class Subscribe {
     static fansubList = ['喵萌', '極影', '幻櫻', '豌豆', '千夏', '桜都', '悠哈璃羽', '动漫国', '動漫國', 'DHR'];

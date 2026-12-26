@@ -1,3 +1,1 @@
-import 'module-alias/register';
-
-import 'src/app';
+import '#src/app.js';

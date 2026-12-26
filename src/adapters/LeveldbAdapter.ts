@@ -2,7 +2,7 @@ import levelttl, { LevelTTL } from 'level-ttl';
 import leveldown from 'leveldown';
 import levelup from 'levelup';
 
-import { LeveldbResult } from 'src/entities/LeveldbResult';
+import { LeveldbResult } from '#src/entities/LeveldbResult.js';
 
 export interface Kvp {
     key: string;
