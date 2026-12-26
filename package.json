@@ -7,13 +7,26 @@
   },
   "author": "Nathan Lam",
   "license": "MIT",
+  "imports": {
+    "#src/*": {
+        "dmhy-notifier/source": "./src/*",
+        "default": "./dist/*"
+    }
+},
+  "scripts": {
+    "ichk": "yarn install --check-files",
+    "start": "node --expose-gc ./dist/index.js",
+    "prebuild": "shx rm -rf dist",
+    "build": "tsc",
+    "format": "prettier --write src/** && yarn lint --fix",
+    "lint": "eslint ./src/"
+  },
   "dependencies": {
     "@elastic/ecs-pino-format": "1.5.0",
     "level-ttl": "3.1.1",
     "leveldown": "6.1.1",
     "levelup": "5.1.1",
-    "module-alias": "2.3.4",
-    "moment-timezone": "0.6.2",
+    "moment-timezone": "0.6.6",
     "node-telegram-bot-api": "0.67.0",
     "pino": "8.21.0",
     "pino-elasticsearch": "6.7.0",
@@ -21,33 +34,22 @@
     "rss-parser": "3.13.0"
   },
   "devDependencies": {
-    "@trivago/prettier-plugin-sort-imports": "4.2.1",
+    "@trivago/prettier-plugin-sort-imports": "7.0.0",
     "@types/level-ttl": "3.1.5",
     "@types/leveldown": "4.0.6",
     "@types/levelup": "5.1.5",
     "@types/node": "24",
     "@types/node-telegram-bot-api": "0.64.13",
-    "@typescript-eslint/eslint-plugin": "8.0.1",
-    "@typescript-eslint/parser": "8.0.1",
-    "eslint": "8.57.0",
-    "eslint-plugin-import": "2.29.0",
-    "eslint-plugin-tsdoc": "0.2.17",
-    "prettier": "2.8.8",
-    "shx": "0.3.4",
-    "ts-node": "10.9.1",
-    "tsconfig-paths": "4.2.0",
-    "typescript": "4.9.5"
-  },
-  "scripts": {
-    "ichk": "yarn install --check-files",
-    "start": "node --expose-gc ./dist/index.js",
-    "dev": "node -r ts-node/register -r tsconfig-paths/register src/index.ts",
-    "prebuild": "shx rm -rf dist",
-    "build": "tsc",
-    "format": "prettier --write src/** && yarn lint --fix",
-    "lint": "eslint ./src/ --ext .js,.jsx,.ts,.tsx"
-  },
-  "_moduleAliases": {
-    "src": "./dist"
+    "@types/xml2js": "0.4.14",
+    "@typescript-eslint/eslint-plugin": "8.77.0",
+    "@typescript-eslint/parser": "8.77.0",
+    "@eslint/js": "10.0.1",
+    "eslint": "10.17.0",
+    "eslint-plugin-import": "2.32.0",
+    "eslint-plugin-tsdoc": "0.5.4",
+    "prettier": "3.10.3",
+    "shx": "0.4.0",
+    "tsx": "4.23.16",
+    "typescript": "6.0.3"
   }
 }

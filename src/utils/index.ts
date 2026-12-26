@@ -1,7 +1,7 @@
 import crypto from 'crypto';
 
-export { Cache } from 'src/utils/Cache';
-export { ZlibHelper } from 'src/utils/ZlibHelper';
+export { Cache } from '#src/utils/Cache.js';
+export { ZlibHelper } from '#src/utils/ZlibHelper.js';
 
 export const isMatch = (testStr: string, conditions: string[]): boolean => {
     const str = testStr.toLowerCase();

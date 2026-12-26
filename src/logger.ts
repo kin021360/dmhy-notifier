@@ -1,7 +1,7 @@
 import pino from 'pino';
 import pretty from 'pino-pretty';
 
-import { esLogEndpoint, esLogIndex } from 'src/config';
+import { esLogEndpoint, esLogIndex } from '#src/config.js';
 
 // eslint-disable-next-line @typescript-eslint/no-require-imports
 const ecsFormat = require('@elastic/ecs-pino-format')();

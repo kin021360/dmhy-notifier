@@ -1,7 +1,7 @@
 import moment from 'moment-timezone';
 
-import { RssService } from 'src/adapters/rssServices/RssService';
-import { RssResultItem } from 'src/entities/RssResultItem';
+import { RssService } from '#src/adapters/rssServices/RssService.js';
+import { RssResultItem } from '#src/entities/RssResultItem.js';
 
 export class MoeRssService extends RssService {
     constructor() {

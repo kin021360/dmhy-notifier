@@ -1,4 +1,4 @@
-import { logger as baseLogger } from 'src/logger';
+import { logger as baseLogger } from '#src/logger.js';
 
 const logger = baseLogger.child({ source: 'Cache' });
 

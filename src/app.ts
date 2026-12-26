@@ -1,10 +1,10 @@
-import { LeveldbAdapter } from 'src/adapters/LeveldbAdapter';
-import { TgBot } from 'src/adapters/TgBot';
-import { DmhyRssService, MoeRssService } from 'src/adapters/rssServices';
-import { cachedbPath, magnetHelperLink, tgBotToken, userdbPath, version } from 'src/config';
-import { Subscribe, User } from 'src/entities';
-import { RssResultItem } from 'src/entities/RssResultItem';
-import { logger as baseLogger } from 'src/logger';
+import { LeveldbAdapter } from '#src/adapters/LeveldbAdapter.js';
+import { TgBot } from '#src/adapters/TgBot.js';
+import { DmhyRssService, MoeRssService } from '#src/adapters/rssServices/index.js';
+import { cachedbPath, magnetHelperLink, tgBotToken, userdbPath, version } from '#src/config.js';
+import { RssResultItem } from '#src/entities/RssResultItem.js';
+import { Subscribe, User } from '#src/entities/index.js';
+import { logger as baseLogger } from '#src/logger.js';
 import {
     Cache,
     ZlibHelper,
@@ -13,7 +13,7 @@ import {
     isToday,
     messagesSplit,
     reduceMagnetQuerystring,
-} from 'src/utils';
+} from '#src/utils/index.js';
 
 const logger = baseLogger.child({ source: 'app' });
 const tgBot = new TgBot(tgBotToken);

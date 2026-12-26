@@ -1,9 +1,8 @@
-/* eslint-disable import/order */
 import { Logger } from 'pino';
 import Parser, { Item } from 'rss-parser';
 import { URL } from 'url';
 
-import { logger as baseLogger } from 'src/logger';
+import { logger as baseLogger } from '#src/logger.js';
 
 const parser = new Parser<{ [key: string]: unknown }, Item>();
 
